@@ -42,7 +42,7 @@ cd beam-analysis-toolkit
 ```
 ### Step 2: Install Dependencies
 
-```bash
+```python
 pip install numpy plotly
 ```
 ## Quick Start Guide
@@ -375,5 +375,14 @@ For issues, questions, or contributions, please:
 1.  Check the troubleshooting section  
 2.  Open an issue on GitHub
 ----------
+## Author
+
+**Namanya Collins** -   [GitHub Profile](https://github.com/collinsnamanya)
+
+If you have any questions or feedback, feel free to reach out:
+- GitHub: [@collinsnamanya](https://github.com/collinsnamanya)
+- Email: collinsnamanya2015@gmail.com
+
+---
 
 **Happy Analyzing!** 🏗️
